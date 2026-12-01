@@ -466,6 +466,16 @@ export default function MapScreen() {
         <Link href="/dex" className="chip chip-link" aria-label={landmarks ? `Dex: ${collected.size} of ${landmarks.length} collected` : 'Dex'}>
           {landmarks ? `Dex ${collected.size} / ${landmarks.length}` : 'Dex'}
         </Link>
+        {/* The Maintenance tab: a hard-hat icon chip, small enough not to crowd the bar on a phone. */}
+        <Link href="/maintenance" className="chip chip-link" aria-label="Maintenance" style={{ padding: '0.3rem 0.4rem', display: 'flex', alignItems: 'center' }}>
+          <svg width="22" height="22" viewBox="0 0 11 11" shapeRendering="crispEdges" aria-hidden="true">
+            <rect x="3" y="2" width="5" height="1" fill="#1e1a2b" />
+            <rect x="2" y="3" width="7" height="3" fill="#f2b43c" />
+            <rect x="5" y="3" width="1" height="3" fill="#b97b1e" />
+            <rect x="1" y="6" width="9" height="1" fill="#1e1a2b" />
+            <rect x="1" y="7" width="9" height="1" fill="#b97b1e" />
+          </svg>
+        </Link>
       </div>
 
       {(error || bannerMessage) && (
